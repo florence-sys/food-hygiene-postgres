@@ -23,7 +23,7 @@ print("\n--- Check 2: which businesses have no postcode? ---")
 no_postcode = df[df["PostCode"].isna()]
 print(no_postcode["BusinessType"].value_counts())
 
-print("\n--Check 3: read the nested Scores and Geocode properly--")
+print("\n--- Check 3: read the nested Scores and Geocode properly ---")
 scores = pd.read_xml("data/FHRS073en-GB.xml", xpath="//EstablishmentDetail/Scores")
 geo = pd.read_xml("data/FHRS073en-GB.xml", xpath="//EstablishmentDetail/Geocode")
 print("Scores rows:", scores.shape, "\n", scores.isna().sum())
