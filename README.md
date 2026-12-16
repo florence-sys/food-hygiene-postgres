@@ -1,6 +1,6 @@
 # Exeter food hygiene ratings in PostgreSQL
 
-This project loads the Food Standards Agency's food hygiene ratings for Exeter into a PostgreSQL database, checks the data's quality, and keeps a dated snapshot of every rating so changes can be tracked over time. A Python script does the import, and you can rerun it safely whenever the FSA publishes a new file.
+This project loads the Food Standards Agency's food hygiene ratings for Exeter into a PostgreSQL database, checks the data's quality, and keeps a dated snapshot of every rating so changes can be tracked over time.Used a Python script to import, you can rerun it safely whenever the FSA publishes a new file.
 
 ## Data
 
